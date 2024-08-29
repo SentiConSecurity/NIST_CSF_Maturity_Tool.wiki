@@ -15,5 +15,5 @@
 <details>
 <summary>References</summary>
 
-- [Reference Links](https://github.com/SentiConSecurity/NIST_CSF_Maturity_Tool/wiki/Refremces#links-to-official-csf-documents)
+- [Reference Links](https://github.com/SentiConSecurity/NIST_CSF_Maturity_Tool/wiki/References#links-to-official-csf-documents)
 </details>
