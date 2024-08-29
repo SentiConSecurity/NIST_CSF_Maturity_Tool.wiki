@@ -8,8 +8,9 @@
 <details>
 <summary>Directions</summary>
 
+- [Overview](https://github.com/SentiConSecurity/NIST_CSF_Maturity_Tool/wiki/Overview)
 - [Customizing the Maturity Levels](https://github.com/SentiConSecurity/NIST_CSF_Maturity_Tool/wiki/Directions)
-- [Customizing the Completing the CSF form](https://github.com/SentiConSecurity/NIST_CSF_Maturity_Tool/wiki/Directions)
+- [Completing the CSF form](https://github.com/SentiConSecurity/NIST_CSF_Maturity_Tool/wiki/Directions)
 </details>
 
 <details>
