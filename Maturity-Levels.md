@@ -12,10 +12,10 @@ The basic presumptions built into the tool are more around security Standards of
 *****
 
 Maturity Level | Expectation of Policy Maturity Level | Expectation of Process Maturity Level
-:--- | :---: | :---
-Level 1 - Initial | Policy or standard does not exist or is not formally approved by management. | Standard process does not exist.
-Level 2 - Repeatable | Policy or standard exists, but has not been reviewed in more than 2 years | Ad-hoc process exists and is done informally.
-Level 3 - Defined | Policy and standard exist with formal management approval. Policy exceptions are documented and approved and occur less than 5% of the time. | Formal process exists and is documented. Evidence can be provided for most activities. Less than 10% exceptions.
-Level 4 - Managed | Policy and standards exist with formal management approval. Policy exceptions are documented and approved and occur less than 3% of the time. | Formal process exists and is documented. Evidence can be provided for all activities and detailed metrics of the process are captured and reported. A minimal target for metrics has been established. Less than 5% of process exceptions occur with minimal reoccurring exceptions.
-Level 5 - Optimizing | Policy and standards exists with formal management approval. Policy exceptions are documented and approved and occur less than 0.5% of the time. | Formal process exists and is documented. Evidence can be provided for all activities and detailed metrics of the process are captured and reported.  Minimal targets for metrics have been established and continually improving. Less than 1% of process exceptions occur.
+:---: | :---: | :---
+Level 1 - `Initial` | Policy or standard does not exist or is not formally approved by management. | Standard process does not exist.
+Level 2 - `Repeatable` | Policy or standard exists, but has not been reviewed in more than 2 years | Ad-hoc process exists and is done informally.
+Level 3 - `Defined` | Policy and standard exist with formal management approval. Policy exceptions are documented and approved and occur less than 5% of the time. | Formal process exists and is documented. Evidence can be provided for most activities. Less than 10% exceptions.
+Level 4 - `Managed` | Policy and standards exist with formal management approval. Policy exceptions are documented and approved and occur less than 3% of the time. | Formal process exists and is documented. Evidence can be provided for all activities and detailed metrics of the process are captured and reported. A minimal target for metrics has been established. Less than 5% of process exceptions occur with minimal reoccurring exceptions.
+Level 5 - `Optimizing` | Policy and standards exists with formal management approval. Policy exceptions are documented and approved and occur less than 0.5% of the time. | Formal process exists and is documented. Evidence can be provided for all activities and detailed metrics of the process are captured and reported.  Minimal targets for metrics have been established and continually improving. Less than 1% of process exceptions occur.
 
