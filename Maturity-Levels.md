@@ -1,15 +1,30 @@
+## Understanding Maturity Levels
 
 From the beginning, one of the biggest issues with the CSF is understanding the level of the intended control's maturity. Back in 2014, when I developed the initial version of this tool, there was no formal way to monitor and manage a control's maturity.
 
 However, even with the publication of the four official NIST CSF Maturity Levels, using them in a modern enterprise leaves much open to interpretation and a lot to be desired.
 
-This tool was designed to leverage the Capability Maturity Model developed by the Carnegie Mellon Software Engineering Institute (SEI) [SEI-CMM](https://sei.cmu.edu). Since many enterprises use this model as a base to measure general information technology maturity, measuring an enterprise's security maturity on the same scale provides a clear apples-to-apples comparison.
+This tool was designed to leverage the [Capability Maturity Model (SEI-CMM)](https://sei.cmu.edu) developed by the Carnegie Mellon Software Engineering Institute (SEI). Since many enterprises use this model as a base to measure general information technology maturity, measuring an enterprise's security maturity on the same scale provides a clear apples-to-apples comparison.
 
 That being said, every enterprise is different, so having the ability to adjust maturity levels to match the IT teams is crucial.
 
 The basic presumptions built into the tool are more around security Standards of Good Practice than any specific enterprise requirement. you can and _should_ adjust them to suit your individual needs.
 
 *****
+
+## Policy Maturity vs Process Maturity
+
+Anyone who has spent any time in security is well aware of the differences between written policies and technical standards and what processes occur in real-life IT operations. The most common example is when the policy states "All users must use two-factor authentication" only to find out that the CEO or CFO refuses to use it. 
+
+When it comes to the CSF, the presumption that policies and processes align perfectly presents a unique challenge - not knowing which one to measure. Most companies would have stellar results on the CSF if all they had to do was worry about policy documents. The reality is that the policies are **rarely** adhered to 100% of the time.
+
+This is the foundational reason for breaking out policy compliance vs process compliance. By measuring both aspects, you achieve a far better understanding of the **actual** risk throughout the enterprise.
+
+*****
+
+## Default Maturity Levels
+
+The maturity levels defined in the tool are generally accepted as `Standards of Good Practice`. These are not `Best Practices` as generally defined, but more around the targets used by leading organizations to elevate their ITSM.
 
 Maturity Level | Expectation of Policy Maturity Level | Expectation of Process Maturity Level
 :---: | :---: | :---
