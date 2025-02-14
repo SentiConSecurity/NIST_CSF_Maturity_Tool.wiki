@@ -2,7 +2,7 @@
 
 
 
-![CSF20_Radar_Medium](https://github.com/user-attachments/assets/54e606a5-4569-49bc-a1e1-dddb3d2cd476)
+![CSF_2.0_Radar](https://github.com/user-attachments/assets/ec21f41e-d858-4c49-9368-7c81c2f84e3e)
 
 
 ![NIST-CSF2 0-Summary](https://github.com/user-attachments/assets/77022917-a57f-4807-b0b1-0386885b8652)
