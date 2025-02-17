@@ -38,3 +38,12 @@ Level 3 - `Defined` | Policy and standard exist with formal management approval.
 Level 4 - `Managed` | Policy and standards exist with formal management approval. Policy exceptions are documented and approved and occur less than 3% of the time. | Formal process exists and is documented. Evidence can be provided for all activities and detailed metrics of the process are captured and reported. A minimal target for metrics has been established. Less than 5% of process exceptions occur with minimal reoccurring exceptions. |
 Level 5 - `Optimizing` | Policies and standards exist with formal management approval. Policy exceptions are documented and approved and occur less than 0.5% of the time. | Formal process exists and is documented. Evidence can be provided for all activities and detailed metrics of the process are captured and reported.  Minimal targets for metrics have been established and continually improving. Less than 1% of process exceptions occur. |
 
+*****
+
+## Defining Target Scores
+
+The Target Maturity Score is the pre-agreed to score that the enterprise wishes to achieve for each sub-category. 
+
+For example, perhaps AcmeCo feels strongly that Identity Management needs to be very mature, so they give “Identity Management, Authentication, and Access Control (PR.AA)” a target score of 4.5, but since they are 100% cloud based, they have very little to do with “Technology Infrastructure Resilience (PR.IR)”, so they give that a target score of 3.0. Both of these targets are completely justifiable for their specific technology stack and enable the organization to focus both time and money on the higher risk areas.
+
+Since, conceptually, Policy and Practice should reasonably be at the same maturity level, there is only one target score for each sub-category. 
