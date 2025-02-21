@@ -39,3 +39,9 @@ Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Licen
 By downloading any of these resources, you acknowledge that you may not use directly,
 or any derivative of, in any commercial aspect including consulting or software development.
 Security professionals are free to use and modify these files to assess their own enterprise infrastructures.
+
+***
+
+### SentiCon Disclaimer
+
+The NIST CSF Maturity Toolkit is provided "as is," without any warranties or guarantees of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, and non-infringement. The developers and contributors shall not be liable for any claims, damages, or other liabilities arising from the use, misuse, or inability to use this software. Users assume all risks associated with its use and are responsible for compliance with any applicable laws and regulations.
