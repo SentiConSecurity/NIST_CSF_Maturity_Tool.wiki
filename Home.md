@@ -25,3 +25,17 @@ Finally, this is in no way intended to infringe upon any work the good folks ove
 * NIST Privacy Framework 1.0 (January, 2020) - https://www.nist.gov/privacy-framework
 
 I hope you find this useful.
+
+***
+
+### Notice of License and Ownership
+
+All of the resources on this page are wholly owned by their respective authors and protected under the Creative Commons International’s Licenses.
+
+#### Creative Commons License
+
+This work is licensed under the:
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.
+By downloading any of these resources, you acknowledge that you may not use directly,
+or any derivative of, in any commercial aspect including consulting or software development.
+Security professionals are free to use and modify these files to assess their own enterprise infrastructures.
