@@ -21,3 +21,9 @@
 
 - [Official Reference Links](https://github.com/SentiConSecurity/NIST_CSF_Maturity_Tool/wiki/References#links-to-official-csf-documents)
 </details>
+
+<details>
+<summary>RSAC 2025 Presentation</summary>
+
+[RSAC2025 GRC-T09 FINAL.pdf](https://github.com/user-attachments/files/20001052/RSAC2025.GRC-T09.FINAL.pdf)
+</details>
