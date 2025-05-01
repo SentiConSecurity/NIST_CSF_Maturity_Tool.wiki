@@ -23,7 +23,8 @@
 </details>
 
 <details>
-<summary>RSAC 2025 Presentation</summary>
+<summary>Training</summary>
 
-[RSAC2025 GRC-T09 FINAL.pdf](https://github.com/user-attachments/files/20001052/RSAC2025.GRC-T09.FINAL.pdf)
+- [RSAC 2025 Session Replay (_RSAC login required_)](https://path.rsaconference.com/flow/rsac/us25/FullAgenda/page/catalog/session/1726408925254001FJrQ)
+- [RSAC 2025 Training Presentation](https://github.com/user-attachments/files/20001052/RSAC2025.GRC-T09.FINAL.pdf)
 </details>
